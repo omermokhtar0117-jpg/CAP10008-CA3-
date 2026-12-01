@@ -1,0 +1,22 @@
+int findNumbers(int* nums, int numsSize) {
+    int count=0;
+int num,digits;
+for(int i=0;i<numsSize;i++){
+ num =nums[i];
+ digits =0;
+while(num>0){
+num=num/10;
+digits++;
+}
+if(digits%2==0){
+    count++;
+}
+}
+return count;
+}
+
+
+
+
+
+
